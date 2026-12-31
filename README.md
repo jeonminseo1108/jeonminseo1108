@@ -27,7 +27,7 @@ This is where I collect the things I build and experiment with.
 
 | 프로젝트 | 설명 | 기술 | 시작 |
 |---|---|---|---|
-| [**Webex 한글 자막**](https://github.com/jeonminseo1108/webex-subtitle) 🔒 | 영어 회의 음성을 PC 안에서 번역해 화면에 자막으로 표시 | `Python` `CTranslate2` `OPUS-MT` | 2026.12 |
+| [**Webex 한글 자막**](https://github.com/jeonminseo1108/webex-subtitle) 🔒 | 영어 회의 음성을 PC 안에서 받아쓰고 번역해 화면에 실시간 자막으로 표시 | `Python` `Whisper` `CTranslate2` `OPUS-MT` | 2026.12 |
 
 <sub>🔒 비공개 저장소</sub>
 
