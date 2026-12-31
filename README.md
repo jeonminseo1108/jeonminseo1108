@@ -28,6 +28,7 @@ This is where I collect the things I build and experiment with.
 | 프로젝트 | 설명 | 기술 | 시작 |
 |---|---|---|---|
 | [**Webex 한글 자막**](https://github.com/jeonminseo1108/webex-subtitle) 🔒 | 영어 회의 음성을 PC 안에서 받아쓰고 번역해 화면에 실시간 자막으로 표시 | `Python` `Whisper` `CTranslate2` `OPUS-MT` | 2026.12 |
+| [**Riceant 국내 주식 추천 앱**](https://github.com/jeonminseo1108/riceant) 🔒 | 매일 아침과 장 마감 전에 AI가 뉴스, 공시, 실적을 분석해 폰 알림과 위젯으로 추천하고 모의투자로 채점<br>**ver1 완료**, ver2 TODO: 추천 알고리즘 개선, 추가 피드백 반영 | `Claude` `Supabase` `TypeScript` `Android` | 2026.12 |
 
 <sub>🔒 비공개 저장소</sub>
 
